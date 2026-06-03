@@ -1,6 +1,9 @@
 🤖 冒险王管家 - 桌面全栈智能体 (Desktop AI Agent)
 这是一个基于大模型 ReAct 架构打造的本地 RPA 数字伴侣。通过接入 QQ 机器人通道，你可以随时随地使用手机发送自然语言指令，让它自动接管并操控你的 Windows 电脑，完成包括文件搜救、网页交互、系统 UI 透视、代码开发等一系列复杂的跨应用任务。
 
+<img width="800" height="450" alt="1" src="https://github.com/user-attachments/assets/6aa4e752-07e4-4a72-98a8-b607d7c00877" />
+<img width="800" height="450" alt="3" src="https://github.com/user-attachments/assets/2a849040-9b9e-4aac-bcf5-66eca67b7ec1" />
+
 ✨ 核心特性 (Key Features)
 🎮 桌面级全能控制 (Desktop Automation)
 - 【独家功能】UI 结构透视与手术刀操控：无需截图！管家自带“X光透视眼”，能直接扫描并读取 Windows 桌面软件（如微信、ERP系统等）的底层控件树，精准锁定目标按钮进行点击或文本输入，零延迟、绝对精准！
@@ -42,3 +45,12 @@
 ### 4. 重新打包为 EXE
 `python build.py`
 打包产物将生成在 `dist/冒险王管家` 目录下。
+
+<img width="800" height="450" alt="3" src="https://github.com/user-attachments/assets/42f18f34-eaa2-4606-aa0d-ebbe0b34abef" />
+
+
+
+
+
+<img width="800" height="450" alt="1" src="https://github.com/user-attachments/assets/6aa4e752-07e4-4a72-98a8-b607d7c00877" />
+
